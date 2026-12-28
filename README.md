@@ -1,46 +1,45 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1F2328&height=220&section=header&text=coldside7777-sudo&fontSize=50&fontColor=F59E0B&desc=Where%20mechanics%20meets%20code.&descAlignY=72&descSize=18" width="100%" alt="coldside7777-sudo" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111418,55:3A424D,100:E8590C&height=240&section=header&text=coldside7777-sudo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Where%20mechanics%20meets%20code.&descAlignY=58&descSize=18" width="100%" alt="coldside7777-sudo" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-1st%20Year%20Mechanical-B45309?style=for-the-badge&labelColor=1F2328" alt="College" />
-  <img src="https://img.shields.io/badge/New%20Panvel-India-B45309?style=for-the-badge&labelColor=1F2328" alt="Location" />
+  <img src="https://img.shields.io/badge/Pillai%20College%20of%20Engineering-1st%20Year%20Mechanical-E8590C?style=for-the-badge&labelColor=111418" alt="College" />
+  <img src="https://img.shields.io/badge/New%20Panvel-India-E8590C?style=for-the-badge&labelColor=111418" alt="Location" />
 </p>
 
 <p align="center">
-  <a href="mailto:coldside7777@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:coldside7777@gmail.com"><img src="https://img.shields.io/badge/Email-111418?style=for-the-badge&logo=gmail&logoColor=E8590C" alt="Email" /></a>
 </p>
 
-## ⚙️ The Engineer
+---
 
-- 🎓 I'm a 1st year Mechanical Engineering student at Pillai College of Engineering
-- 🔥 Right now I'm learning Git and GitHub, and building this profile README
-- 📐 I'm interested in CAD and 3D design
-- 🤝 Open to: internships and collaboration
+## ⚙️ About Me
 
-## 🛠️ The Armoury
+> 🎓 1st year Mechanical Engineering student at Pillai College of Engineering<br>
+> 📐 Interested in CAD and 3D design<br>
+> 🔧 Learning Git and GitHub, and building this profile README<br>
+> 🤝 Open to internships and collaboration
 
-**Languages**
+## 🧰 The Toolbox
 
-![C++](https://img.shields.io/badge/C%2B%2B-1F2328?style=for-the-badge&logo=cplusplus&logoColor=F59E0B)
-![Python](https://img.shields.io/badge/Python-1F2328?style=for-the-badge&logo=python&logoColor=F59E0B)
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-111418?style=for-the-badge&logo=cplusplus&logoColor=E8590C" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-111418?style=for-the-badge&logo=python&logoColor=E8590C" alt="Python" />
+  <img src="https://img.shields.io/badge/AutoCAD-111418?style=for-the-badge" alt="AutoCAD" />
+  <img src="https://img.shields.io/badge/Git-111418?style=for-the-badge&logo=git&logoColor=E8590C" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-111418?style=for-the-badge&logo=github&logoColor=E8590C" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-111418?style=for-the-badge" alt="VS Code" />
+</p>
 
-**Tools**
-
-![AutoCAD](https://img.shields.io/badge/AutoCAD-1F2328?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-1F2328?style=for-the-badge&logo=git&logoColor=F59E0B)
-![GitHub](https://img.shields.io/badge/GitHub-1F2328?style=for-the-badge&logo=github&logoColor=F59E0B)
-![VS Code](https://img.shields.io/badge/VS%20Code-1F2328?style=for-the-badge)
-
-## 📊 Forge Status
+## 🔥 In the Forge
 
 | Area | Level | Details |
-| --- | --- | --- |
+| :--- | :---: | :--- |
 | C++ | Learning | Picking up the language |
 | Python | Learning | Picking up the language |
 | Git and GitHub | Learning | Setting up my profile README |
 
-## 🔩 On the Workbench
+## 🎯 Current Focus
 
 ~~~yaml
 learning:
@@ -51,4 +50,4 @@ building:
 
 <p align="center"><i>"Where mechanics meets code."</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=B45309&height=8&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8590C,45:3A424D,100:111418&height=130&section=footer" width="100%" alt="" />
