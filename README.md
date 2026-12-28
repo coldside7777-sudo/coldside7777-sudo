@@ -8,10 +8,6 @@
   <a href="mailto:coldside7777@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F0C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spur_gears_animation.gif" width="600" alt="Spinning spur gears" />
-</p>
-
 # 💿 Side A: Origin Story
 
 ### 👋 Hey, I'm coldside7777-sudo
